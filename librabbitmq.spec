@@ -14,6 +14,7 @@ URL:		https://github.com/alanxz/rabbitmq-c
 Source0:	https://github.com/%{gh_owner}/%{gh_project}/archive/%{gh_commit}/%{gh_project}-%{version}-%{gh_short}.tar.gz
 Patch0:		librabbitmq-fix-build.patch
 BuildRequires:	cmake > 2.8
+BuildRequires:	make
 BuildRequires:	pkgconfig(openssl)
 BuildRequires:	pkgconfig(popt)
 %if %{with docs}
